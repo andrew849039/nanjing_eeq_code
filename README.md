@@ -1,8 +1,12 @@
 # EEQ Spatial-Context Modeling
 
-This repository contains the reproducible code workflow for estimating ecological environment quality (EEQ) under a reduced RGBN input setting. The package includes data-layout checks, patch-based deep learning training, tabular baseline training, DEM ablation, and metric summarization.
+This repository contains the code workflow for estimating ecological environment quality (EEQ) under a reduced RGBN input setting. The package includes data-layout checks, patch-based deep learning training, tabular baseline training, DEM ablation, and metric summarization.
 
-No remote-sensing rasters, patch arrays, prediction tables, or trained model weights are included in this code release.
+## Research material availability
+
+The source code and workflow documentation are publicly available in this repository. The processed research data and model outputs are not currently deposited here: remote-sensing rasters, patch arrays, prediction tables, figure source data, and trained model weights are not included. The `data/` and `outputs/` directories are local placeholders excluded from version control.
+
+This repository should be cited as a code source, not as a public archive of the processed data underlying manuscript results. A link to a separate data archive can be added here when those materials are deposited.
 
 ## Project Layout
 
