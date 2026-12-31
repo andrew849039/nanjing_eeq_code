@@ -1,0 +1,8 @@
+layer,bytes,required_at_deployment,width,height,dtype,compression
+s2_B2.tif,73726575,True,8559,15381,float32,deflate
+s2_B3.tif,74614189,True,8559,15381,float32,deflate
+s2_B4.tif,75918003,True,8559,15381,float32,deflate
+s2_B8.tif,84212723,True,8559,15381,float32,deflate
+s2_B11.tif,107066509,False,8559,15381,float32,deflate
+s2_B12.tif,107130196,False,8559,15381,float32,deflate
+lst.tif,116347691,False,8559,15381,float32,deflate
